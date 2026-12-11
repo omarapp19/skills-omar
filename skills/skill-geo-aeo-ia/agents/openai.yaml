@@ -1,0 +1,4 @@
+interface:
+  display_name: "GEO/AEO IA"
+  short_description: "Auditoría y preparación para búsqueda con IA"
+  default_prompt: "Usá $skill-geo-aeo-ia para auditar el acceso y la comprensión de las páginas públicas de este sitio."

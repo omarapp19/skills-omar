@@ -1,0 +1,284 @@
+﻿# Skills Omar
+
+Respaldo organizado de todas las skills instaladas en el entorno local de desarrollo y Antigravity.
+
+## Resumen
+
+- **Skills personales y de agentes (skills/)**: 138
+- **Skills de plugins (plugins/)**: 101
+- **Skills integradas (uiltin/)**: 17
+- **Total**: 256
+
+## Estructura
+
+- skills/: Skills instaladas en .agents/skills y .gemini/config/skills.
+- plugins/: Skills incluidas en los plugins activos de .gemini/config/plugins.
+- uiltin/: Skills integradas de Antigravity.
+
+## Skills personales y de agentes (138)
+
+- `agentic`
+- `anatomy`
+- `animate`
+- `animate-expo`
+- `animation-vocabulary`
+- `ant`
+- `apple-design`
+- `artistic`
+- `ask-sonner`
+- `auditoria-web`
+- `basic`
+- `bento`
+- `bold`
+- `brandkit`
+- `brutalism`
+- `cafe`
+- `cavecrew`
+- `caveman`
+- `caveman-commit`
+- `caveman-compress`
+- `caveman-discover`
+- `caveman-evidence-review`
+- `caveman-explore`
+- `caveman-help`
+- `caveman-learn`
+- `caveman-manage`
+- `caveman-optimize`
+- `caveman-review`
+- `caveman-setup`
+- `caveman-stats`
+- `claude`
+- `claymorphism`
+- `clean`
+- `codex`
+- `colorful`
+- `contemporary`
+- `corporate`
+- `cosmic`
+- `creador-de-flyers`
+- `creador-de-paginas-web`
+- `crear-carrusel-punilla-digital`
+- `creative`
+- `design-taste-frontend`
+- `design-taste-frontend-v1`
+- `dithered`
+- `doodle`
+- `dramatic`
+- `editorial`
+- `emil-design-eng`
+- `enterprise`
+- `expressive`
+- `fantasy`
+- `fiction`
+- `find-animation-opportunities`
+- `find-skills`
+- `flat`
+- `friendly`
+- `full-output-enforcement`
+- `futuristic`
+- `generador-de-habilidades-de-marca`
+- `generar-qr`
+- `geometric`
+- `glassmorphism`
+- `gpt-taste`
+- `gradient`
+- `gsap-core`
+- `gsap-frameworks`
+- `gsap-performance`
+- `gsap-plugins`
+- `gsap-react`
+- `gsap-scrolltrigger`
+- `gsap-timeline`
+- `gsap-utils`
+- `high-end-visual-design`
+- `imagegen-frontend-mobile`
+- `imagegen-frontend-web`
+- `image-to-code`
+- `immersive`
+- `impeccable`
+- `impeccable-poster`
+- `improve-animations`
+- `industrial-brutalist-ui`
+- `investigate-first`
+- `kit-de-redes-sociales`
+- `lean-build`
+- `levels`
+- `lingo`
+- `logo-web-kit`
+- `make-interfaces-feel-better`
+- `material`
+- `matrix`
+- `migration`
+- `minimal`
+- `minimalist-ui`
+- `modern`
+- `mono`
+- `neobrutalism`
+- `neon`
+- `neumorphism`
+- `pacman`
+- `paper`
+- `perspective`
+- `pick-ui-library`
+- `playwright-skill`
+- `power`
+- `premium`
+- `professional`
+- `prototype`
+- `pulse`
+- `redesign-existing-projects`
+- `refined`
+- `retro`
+- `review-animations`
+- `riso`
+- `roku`
+- `safe-refactor`
+- `sega`
+- `seo-web`
+- `shadcn`
+- `sketch`
+- `skeumorphism`
+- `skill-geo-aeo-ia`
+- `sleek`
+- `spacious`
+- `square`
+- `stitch`
+- `stitch-design-taste`
+- `storytelling`
+- `surgical-patch`
+- `task-observer`
+- `terracotta`
+- `tetris`
+- `verify-and-stop`
+- `vibrant`
+- `vintage`
+- `web-design-guidelines`
+- `web-development`
+- `write-swift`
+
+## Skills de plugins (101)
+
+- **android-cli-plugin** (3)
+  - `compose-preview`
+  - `device-hub`
+  - `references`
+- **canva** (15)
+  - `canva-agent-guide`
+  - `canva-autofill`
+  - `canva-brand-check`
+  - `canva-bulk-create`
+  - `canva-cli`
+  - `canva-create-flyer`
+  - `canva-design-feedback`
+  - `canva-edit-design`
+  - `canva-implement-feedback`
+  - `canva-instagram-post`
+  - `canva-product-ad`
+  - `canva-resize-for-social-media`
+  - `canva-social-media-campaign`
+  - `canva-template-autofill-setup`
+  - `canva-thumbnail-maker`
+- **chrome-devtools-plugin** (7)
+  - `a11y-debugging`
+  - `chrome-devtools`
+  - `cookie-debugging`
+  - `debug-optimize-lcp`
+  - `inspect-in-devtools`
+  - `memory-leak-debugging`
+  - `troubleshooting`
+- **firebase** (13)
+  - `extension_to_functions_codebase`
+  - `firebase_ai_logic_basics`
+  - `firebase_app_hosting_basics`
+  - `firebase_auth_basics`
+  - `firebase_basics`
+  - `firebase_crashlytics`
+  - `firebase_data_connect_basics`
+  - `firebase_firestore`
+  - `firebase_hosting_basics`
+  - `firebase_remote_config_basics`
+  - `firebase_security_rules_auditor`
+  - `firestore_rules_creation`
+  - `xcode_project_setup`
+- **gdocs** (1)
+  - `gdocs`
+- **gdrive** (1)
+  - `gdrive`
+- **gemini-api** (5)
+  - `gemini-api-cli`
+  - `gemini-api-dev`
+  - `gemini-live-api-dev`
+  - `gemini-omni-flash-api`
+  - `genie-4-live-world`
+- **gmail** (1)
+  - `gmail`
+- **google-antigravity-sdk** (1)
+  - `google-antigravity-sdk`
+- **gsheets** (1)
+  - `gsheets`
+- **gslides** (1)
+  - `gslides`
+- **supabase** (2)
+  - `supabase`
+  - `supabase-postgres-best-practices`
+- **vercel-plugin** (40)
+  - `access-protected-vercel-deployment`
+  - `ai-gateway`
+  - `ai-sdk`
+  - `auth`
+  - `bootstrap`
+  - `botid`
+  - `build-agents`
+  - `cdn-caching`
+  - `chat-sdk`
+  - `client-side-security`
+  - `create-a-backend`
+  - `custom-metrics`
+  - `daemons`
+  - `deployments-cicd`
+  - `domains`
+  - `env-vars`
+  - `eve`
+  - `flags-sdk`
+  - `is-agentic`
+  - `knowledge-update`
+  - `marketplace`
+  - `microfrontends`
+  - `offload-to-sandbox`
+  - `queues`
+  - `react-best-practices`
+  - `routing-middleware`
+  - `runtime-cache`
+  - `vercel-agent`
+  - `vercel-cli`
+  - `vercel-connect`
+  - `vercel-firewall`
+  - `vercel-flags`
+  - `vercel-functions`
+  - `vercel-sandbox`
+  - `vercel-schedules`
+  - `vercel-services`
+  - `vercel-storage`
+  - `vercel-tracing`
+  - `verification`
+  - `workflow`
+
+## Skills integradas (17)
+
+- `agy-customizations`
+- `antigravity_guide`
+- `automation`
+- `conversations`
+- `generative_ui`
+- `mcp-app-development`
+- `migrate-agent-settings`
+- `migrate-workflows`
+- `native_swarm`
+- `native_swarm_coordination`
+- `permissioned-github`
+- `plugin`
+- `run-workflow`
+- `swarm_monitor`
+- `swarm_narrator`
+- `swarm_pane`
+- `ui-plugin-navigation`
